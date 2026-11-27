@@ -1,0 +1,103 @@
+{
+  "updated_at": "2026-11-27T15:32:11Z",
+  "rates": [
+    {
+      "code": "USD",
+      "symbol": "$",
+      "decimals": 2,
+      "mid": 25825.0,
+      "source": "VCB"
+    },
+    {
+      "code": "EUR",
+      "symbol": "€",
+      "decimals": 2,
+      "mid": 28362.07,
+      "source": "VCB"
+    },
+    {
+      "code": "CNY",
+      "symbol": "¥",
+      "decimals": 2,
+      "mid": 3859.555,
+      "source": "VCB"
+    },
+    {
+      "code": "JPY",
+      "symbol": "¥",
+      "decimals": 0,
+      "mid": 161.63,
+      "source": "VCB"
+    },
+    {
+      "code": "KRW",
+      "symbol": "₩",
+      "decimals": 0,
+      "mid": 18.38,
+      "source": "VCB"
+    },
+    {
+      "code": "GBP",
+      "symbol": "£",
+      "decimals": 2,
+      "mid": 33720.21,
+      "source": "VCB"
+    },
+    {
+      "code": "AUD",
+      "symbol": "A$",
+      "decimals": 2,
+      "mid": 17117.235,
+      "source": "VCB"
+    },
+    {
+      "code": "THB",
+      "symbol": "฿",
+      "decimals": 2,
+      "mid": 722.665,
+      "source": "VCB"
+    },
+    {
+      "code": "SGD",
+      "symbol": "S$",
+      "decimals": 2,
+      "mid": 19947.16,
+      "source": "VCB"
+    },
+    {
+      "code": "TWD",
+      "symbol": "NT$",
+      "decimals": 0,
+      "mid": 783.0854,
+      "source": "ER-API"
+    },
+    {
+      "code": "CAD",
+      "symbol": "C$",
+      "decimals": 2,
+      "mid": 18059.775,
+      "source": "VCB"
+    },
+    {
+      "code": "HKD",
+      "symbol": "HK$",
+      "decimals": 2,
+      "mid": 3283.2,
+      "source": "VCB"
+    },
+    {
+      "code": "MYR",
+      "symbol": "RM",
+      "decimals": 2,
+      "mid": 6277.09,
+      "source": "VCB"
+    },
+    {
+      "code": "CHF",
+      "symbol": "CHF ",
+      "decimals": 2,
+      "mid": 30856.535,
+      "source": "VCB"
+    }
+  ]
+}
